@@ -1,5 +1,4 @@
-<div style="display:flex;align-items:center;align-content:center;justify-content:space-between">
-<h1>Skyra Wiki</h1><img src="./assets/skyra.png" height="200"/>
+<div><img src="./assets/skyra.png" height="200"/>
 </div>
 
 ---
