@@ -2,6 +2,15 @@
 
 ---
 
+**Table of contents**
+- [What is PostgreSQL?](#what-is-postgresql)
+- [Why do we use PostgreSQL?](#why-do-we-use-postgresql)
+- [Why are there no alternatives for during development?](#why-are-there-no-alternatives-for-during-development)
+- [Setting up PostgreSQL](#setting-up-postgresql)
+  * [Prerequisites](#prerequisites)
+  * [Starting your Postgres instance](#starting-your-postgres-instance)
+  * [Cleaning the database and restarting it](#cleaning-the-database-and-restarting-it)
+
 # What is PostgreSQL?
 
 PostgreSQL is a free and open-source relational database management system (DBMS). It is one of the most popular DBMS's available.

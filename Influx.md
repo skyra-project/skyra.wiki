@@ -2,6 +2,32 @@
 
 ---
 
+**Table of contents**
+- [What is InfluxDB?](#what-is-influxdb)
+- [Why do we use InfluxDB?](#why-do-we-use-influxdb)
+- [Influx queries](#influx-queries)
+  * [Total Guild Count](#total-guild-count)
+    + [Query](#query)
+    + [Panel configuration](#panel-configuration)
+  * [Guild Difference over Time](#guild-difference-over-time)
+    + [Query](#query-1)
+    + [Panel configuration](#panel-configuration-1)
+  * [Total Command Uses](#total-command-uses)
+    + [Query](#query-2)
+    + [Panel configuration](#panel-configuration-2)
+  * [Total User Count](#total-user-count)
+    + [Query](#query-3)
+    + [Panel configuration](#panel-configuration-3)
+  * [Total Active Voice Connection](#total-active-voice-connection)
+    + [Query](#query-4)
+    + [Panel configuration](#panel-configuration-4)
+  * [Active Voice Connections - Gauge](#active-voice-connections---gauge)
+    + [Query](#query-5)
+    + [Panel configuration](#panel-configuration-5)
+  * [All command uses - table](#all-command-uses---table)
+    + [Query](#query-6)
+    + [Panel configuration](#panel-configuration-6)
+
 # What is InfluxDB?
 
 InfluxDB is a way to keep track of Skyra's metrics in real-time on an awesome dashboard.
