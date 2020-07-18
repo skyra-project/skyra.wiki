@@ -1,5 +1,5 @@
-* [Home](./Home)
-* [Influx](./Influx)
-* [PostgreSQL](./PostgreSQL)
+* [🏠 Home](./Home)
+* [🗺 Influx](./Influx)
+* [📚 PostgreSQL](./PostgreSQL)
 
 
