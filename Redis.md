@@ -52,7 +52,7 @@ docker-compose -p skyra -f ./docker/docker-compose.yml up -d redis
 [redis]: https://redis.io
 [saelem]: ./Saelem
 [redis page]: ./Redis
-[`.env.local`]: ./../../docker/configs/.env.local
-[`configs`]: ./../../docker/configs/
-[`redis.conf`]: ./../../docker/configs/redis.conf
-[`redis.local.conf`]: ./../../docker/configs/redis.local.conf
+[`.env.local`]: ./../blob/main/docker/configs/.env.local
+[`configs`]: ./../blob/main/docker/configs/
+[`redis.conf`]: ./../blob/main/docker/configs/redis.conf
+[`redis.local.conf`]: ./../blob/main/docker/configs/redis.local.conf

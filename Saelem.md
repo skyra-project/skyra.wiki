@@ -56,7 +56,7 @@ docker-compose -p skyra -f ./docker/docker-compose.yml up -d saelem
 [docker for vscode]: https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker
 [redis]: https://redis.io
 [redis page]: ./Redis
-[`.env.local`]: ./../../docker/configs/.env.local
-[`.env`]: ./../../docker/configsconfigs/.env
-[`configs`]: ./../../docker/configs/
-[`redis.local.conf`]: ./../../docker/configs/redis.local.conf
+[`.env.local`]: ./../blob/main/docker/configs/.env.local
+[`.env`]: ./../blob/main/docker/configs/.env
+[`configs`]: ./../blob/main/docker/configs/
+[`redis.local.conf`]: ./../blob/main/docker/configs/redis.local.conf
