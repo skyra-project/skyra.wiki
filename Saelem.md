@@ -2,10 +2,11 @@
 
 **Table of contents**
 
--   [What is Redis?](#what-is-redis)
--   [Setting up Redis](#setting-up-redis)
+-   [What is Saelem?](#what-is-saelem)
+-   [Why do we use Saelem?](#why-do-we-use-saelem)
+-   [Setting up Saelem](#setting-up-saelem)
     -   [Prerequisites](#prerequisites)
-    -   [Starting your Redis instance](#starting-your-redis-instance)
+    -   [Starting your Saelem instance](#starting-your-saelem-instance)
         -   [Setitng up the environment](#setitng-up-the-environment)
         -   [Starting the Docker container](#starting-the-docker-container)
 

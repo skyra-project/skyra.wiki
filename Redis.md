@@ -2,11 +2,10 @@
 
 **Table of contents**
 
--   [What is Saelem?](#what-is-saelem)
--   [Why do we use Saelem?](#why-do-we-use-saelem)
--   [Setting up Saelem](#setting-up-saelem)
+-   [What is Redis?](#what-is-redis)
+-   [Setting up Redis](#setting-up-redis)
     -   [Prerequisites](#prerequisites)
-    -   [Starting your Saelem instance](#starting-your-saelem-instance)
+    -   [Starting your Redis instance](#starting-your-redis-instance)
         -   [Setitng up the environment](#setitng-up-the-environment)
         -   [Starting the Docker container](#starting-the-docker-container)
 
@@ -30,7 +29,7 @@ Lastly in order to use Saelem you will also need to setup [Redis]. Please refer 
 
 1. Copy the [`redis.conf`] file in the [`configs`] directory and rename the new file to [`redis.local.conf`]
 1. Fill in the password as desired. This should match the values in [`.env.local`]  
-    Note: **_DO NOT edit the port!_**
+   Note: **_DO NOT edit the port!_**
 
 ### Starting the Docker container
 
