@@ -18,7 +18,7 @@ Redis is an open source (BSD licensed), in-memory data structure store, used as 
 
 ## Prerequisites
 
-You will need to install [Docker] if you want to easily create and manage the PostgreSQL instance. You should also be sure to install [docker-compose] to make the process easiest.
+You will need to install [Docker] if you want to easily create the Redis instance. You should also be sure to install [docker-compose] to make the process easiest.
 
 Next we recommend you install [PowerShell Core] as we provide a PowerShell script to call various [docker-compose] commands. This is optional however, if you know your way around [docker-compose] or have an extension such as [Docker for VSCode][].
 

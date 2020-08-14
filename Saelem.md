@@ -21,7 +21,7 @@ There simply aren't any good public horoscope API's out there. Either they lack 
 
 ## Prerequisites
 
-You will need to install [Docker] if you want to easily create and manage the PostgreSQL instance. You should also be sure to install [docker-compose] to make the process easiest.
+You will need to install [Docker] if you want to easily create the Saelem instance. You should also be sure to install [docker-compose] to make the process easiest.
 
 Next we recommend you install [PowerShell Core] as we provide a PowerShell script to call various [docker-compose] commands. This is optional however, if you know your way around [docker-compose] or have an extension such as [Docker for VSCode][].
 
