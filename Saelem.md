@@ -7,8 +7,6 @@
 -   [Setting up Saelem](#setting-up-saelem)
     -   [Prerequisites](#prerequisites)
     -   [Starting your Saelem instance](#starting-your-saelem-instance)
-        -   [Setitng up the environment](#setitng-up-the-environment)
-        -   [Starting the Docker container](#starting-the-docker-container)
 
 # What is Saelem?
 
@@ -30,16 +28,6 @@ Lastly in order to use Saelem you will also need to setup [Redis]. Please refer 
 
 ## Starting your Saelem instance
 
-### Setitng up the environment
-
-1. Copy the [`.env`] file in [`configs`] directory and rename the copy to [`.env.local`]
-1. Fill in `SAELEM_REDIS_PASSWORD` as desired. This should match the values in [`redis.local.conf`]
-1. Fill in `SAELEM_REDIS_HOST` as desired. The default of `host.docker.internal` works on Windows and MacOs, for Linux use `172.17.0.1`
-1. Fill in `SAELEM_REDIS_DATABASE` as desired, this should be a number between 0 and 16.  
-   Note: **_DO NOT edit the SAELEM_REDIS_PORT_**
-
-### Starting the Docker container
-
 Start a Saelem container:
 
 ```ps1
@@ -57,7 +45,3 @@ docker-compose -p skyra -f ./docker/docker-compose.yml up -d saelem
 [docker for vscode]: https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker
 [redis]: https://redis.io
 [redis page]: ./Redis
-[`.env.local`]: ./../blob/main/docker/configs/.env.local
-[`.env`]: ./../blob/main/docker/configs/.env
-[`configs`]: ./../blob/main/docker/configs/
-[`redis.local.conf`]: ./../blob/main/docker/configs/redis.local.conf
