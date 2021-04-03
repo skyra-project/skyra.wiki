@@ -7,7 +7,7 @@
 -   [Why do we use InfluxDB?](#why-do-we-use-influxdb)
 -   [Setting up InfluxDB](#setting-up-influxdb)
     -   [Prerequisites](#prerequisites)
-    -   [Starting your Postgres instance](#starting-your-postgres-instance)
+    -   [Starting your InfluxDB instance](#starting-your-influxdb-instance)
 -   [Influx queries](#influx-queries)
     -   [Total Guild Count](#total-guild-count)
         -   [Query](#query)
@@ -47,7 +47,7 @@ You will need to install [Docker] if you want to easily create and manage the Po
 
 Lastly we recommend you install [PowerShell Core] as we provide a PowerShell script to call various [docker-compose] commands. This is optional however, if you know your way around [docker-compose] or have an extension such as [Docker for VSCode][].
 
-## Starting your Postgres instance
+## Starting your InfluxDB instance
 
 The following commands can be used in succession to do the initial launch of the PostgreSQL instance and setting up the database schema.
 
