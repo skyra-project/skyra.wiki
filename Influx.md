@@ -43,13 +43,13 @@ We wanted a good platform to keep track of our metrics that also integrates well
 
 ## Prerequisites
 
-You will need to install [Docker] if you want to easily create and manage the PostgreSQL instance. You should also be sure to install [docker-compose] to make the process easiest.
+You will need to install [Docker] if you want to easily create and manage the InfluxDB instance. You should also be sure to install [docker-compose] to make the process easiest.
 
 Lastly we recommend you install [PowerShell Core] as we provide a PowerShell script to call various [docker-compose] commands. This is optional however, if you know your way around [docker-compose] or have an extension such as [Docker for VSCode][].
 
 ## Starting your InfluxDB instance
 
-The following commands can be used in succession to do the initial launch of the PostgreSQL instance and setting up the database schema.
+The following commands can be used in succession to do the initial launch of the InfluxDB instance and setting up the queries.
 
 First create a Docker volume:
 
