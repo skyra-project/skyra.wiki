@@ -28,7 +28,7 @@ Start a Redis container:
 yarn dockerps start redis
 
 # When not using Powershell
-docker-compose -p skyra -f ./docker/docker-compose.yml up -d redis
+docker-compose -p skyra -f ./.docker/docker-compose.yml up -d redis
 ```
 
 [docker]: https://docs.docker.com/desktop/

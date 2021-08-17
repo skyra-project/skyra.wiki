@@ -35,7 +35,7 @@ Start a Saelem container:
 yarn dockerps start saelem
 
 # When not using Powershell
-docker-compose -p skyra -f ./docker/docker-compose.yml up -d saelem
+docker-compose -p skyra -f ./.docker/docker-compose.yml up -d saelem
 ```
 
 [astrology.tv]: https://astrology.tv

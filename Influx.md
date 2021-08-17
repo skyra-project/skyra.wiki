@@ -64,7 +64,7 @@ Then start an Influx container:
 yarn dockerps start influx
 
 # When not using Powershell
-docker-compose -p skyra -f ./docker/docker-compose.yml up -d influx
+docker-compose -p skyra -f ./.docker/docker-compose.yml up -d influx
 ```
 
 # Influx queries

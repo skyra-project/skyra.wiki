@@ -49,7 +49,7 @@ Then start a Postgres container:
 yarn dockerps start postgres
 
 # When not using Powershell
-docker-compose -p skyra -f ./docker/docker-compose.yml up -d postgres
+docker-compose -p skyra -f ./.docker/docker-compose.yml up -d postgres
 ```
 
 Next make sure the TypeScript has been compiled:
