@@ -21,13 +21,6 @@
 </p>
 
 <p>
-<a href="./Saelem">
-    <img style="vertical-align: middle; margin-right: 0.5rem;" width="24" src="./assets/sidebar/saelem.svg" />
-    Saelem
-</a>
-</p>
-
-<p>
 <a href="./Redis">
     <img style="vertical-align: middle; margin-right: 0.5rem;" width="24" src="./assets/sidebar/redis.svg" />
     Redis
